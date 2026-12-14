@@ -35,7 +35,7 @@ concurrency:
   group: overflow-${{ inputs.title }}
 jobs:
   heavy:
-    uses: WuberAddon/wuber/.github/workflows/checks-heavy.yml@main
+    uses: WuberAddon/wuber/.github/workflows/checks-heavy.yml@claude/ci-overflow
     with:
       repository: WuberAddon/wuber
       sha: ${{ inputs.sha }}
